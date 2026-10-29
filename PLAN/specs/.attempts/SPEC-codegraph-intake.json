@@ -1,0 +1,22 @@
+{
+  "spec": "SPEC-codegraph-intake",
+  "attempts": [
+    {
+      "at": "2026-10-29T13:12:14",
+      "dims_before": [
+        "QUESTIONS"
+      ],
+      "dims": [
+        "QUESTIONS"
+      ],
+      "rc": 0,
+      "account": "acct-09",
+      "diagnosis": "Done. The question was already parked as **OI-0003** in this repo's `OPEN-DECISIONS.md` (status `OPEN`, unanswered) \u2014 the spec just never cited the row id. I pointed the `**Answer:**` field at it rather than inventing a ruling; `Status: QUESTIONS-OUT` was left untouched.",
+      "observed": {
+        "err": "",
+        "out": "Done. The question was already parked as **OI-0003** in this repo's `OPEN-DECISIONS.md` (status `OPEN`, unanswered) \u2014 the spec just never cited the row id. I pointed the `**Answer:**` field at it rather than inventing a ruling; `Status: QUESTIONS-OUT` was left untouched.\n"
+      }
+    }
+  ],
+  "parked": false
+}

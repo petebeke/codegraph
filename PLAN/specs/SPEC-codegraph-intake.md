@@ -92,7 +92,7 @@ missing capability.
    the next time a session on a large repo would benefit from CodeGraph's stated value prop (fewer
    Read/Grep calls on structural questions) — cost of being wrong either way is low, since adopting
    later is just wiring one project's MCP config, and un-adopting is deleting that same entry.
-   **Answer:** <PARKED>
+   **Answer:** <PARKED as OI-0003 — filed in this repo's OPEN-DECISIONS.md, status OPEN, not yet answered>.
 
 ## Build order
 1. Fast-forward `origin/main` to `upstream/main` (`git fetch upstream && git merge --ff-only upstream/main && git push origin main`) — gate: `git rev-list --count main..upstream/main` reports `0`.
