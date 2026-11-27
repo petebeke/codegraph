@@ -1,4 +1,10 @@
 
+
+
+## Settled decisions (history)
+
+🤖 **RETIRED 2026-11-27 — ruled — see DECISIONS.md DEC-0001 (decision-pipeline, confidence HIGH)**
+
 ## DEC-0001 — The viewer (codegraph ui/web) has been exercised on Expo apps only — src/bin/viewer-gate.ts's own comment says it has…
 
 **Row:** `OI-0001` · raised from `PLAN/specs/SPEC-internal-backlog-becomes-ledger-rows.md` <!-- sq:9b983e78cd -->
