@@ -1,0 +1,9 @@
+# Decisions
+
+<!-- decision-pipeline-application:1c83afc7c41c0eb167b17e3960885d75329263026e0572fb63568e6fa5080626 -->
+## DEC-0001 — Record OI-0001 as blocked-on-him (the stricter of the block's two options), not 
+**Ruled by:** decision-pipeline (automated), 2026-11-27 · **Confidence:** HIGH
+**Context.** Q1 and Q2 agree here, not just Q1 alone: the viewer-gate.ts comment I read directly confirms the breadth gap is real and still coded-in today (Expo-only, explicitly excluding API/Laravel/Spring/Angular/Swift), and no ruling on OI-0001 exists in any decisions file in this repo — so the question is both still accurate and still fully open. The choice itself is a product go/no-go (is Expo-only validation sufficient to un-hide a public CLI command), which is explicitly outside code-mechanics authority and belongs to the founder per the spec's own 'why it is his' framing. The asymmetry the block itself states holds up under verification: viewer-gate.ts is a real, active refusal gate (not stale), so an informational-only row risks the gate being removed by a future contributor's own judgment and the viewer shipping its known gap across five more framework communities — a user-facing, hard-to-walk-back cost. Blocked-on-him costs at most one more question on his page before an already-gated, already-hidden command unhides.
+**Ruling.** Record OI-0001 as blocked-on-him (the stricter of the block's two options), not informational.
+**Unblocks.** Recording this ruling on OI-0001 lets PLAN/specs/SPEC-internal-backlog-becomes-ledger-rows.md re-grade out of QUESTIONS-OUT, files the viewer-launch-readiness checklist row (AGENTS.md:92's at-launch steps + viewer-gate.ts's untested-framework list + issues #1900/#1816/#1666) as a blocked-on-him OI-#### row, and lets the rest of that spec be adopted as a project.
+**Status:** RULED (automated, high confidence, STANDARD category).
