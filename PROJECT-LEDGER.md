@@ -4,7 +4,7 @@
 > waiting on. **Canonical open-items store.**
 
 **Protocol:** OIL v5.5.0
-**Page:** (set on first publish)
+**Page:** https://oil-web-production.up.railway.app/r/codegraph
 **Installed:** 2026-10-29 (oil-install.py)
 **Last reconciled:** never — the first /wrap performs the first reconcile
 **Next IDs:** PRJ-001 · OI-0004 · XA-001
