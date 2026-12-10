@@ -1,0 +1,9 @@
+name: Door tag (W1-2 floor)
+on:
+  pull_request:
+    types: [opened, labeled, unlabeled, synchronize, reopened, ready_for_review]
+jobs:
+  door:
+    permissions:
+      pull-requests: read
+    uses: petebeke/.github/.github/workflows/door-tag-check.yml@main
