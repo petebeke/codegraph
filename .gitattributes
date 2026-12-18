@@ -1,0 +1,5 @@
+
+# One row per line: keep BOTH sides of a conflicting hunk rather than letting a
+# strategy-option merge resolve the whole register wholesale, and refuse (rather than
+# silently double) a same-id clash (INV-LEDGER-005).
+PROJECT-LEDGER.md merge=ledger
